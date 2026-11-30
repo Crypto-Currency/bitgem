@@ -3,6 +3,7 @@ TARGET = bitgem-qt
 VERSION = 0.7.5.0
 INCLUDEPATH += src src/json src/qt
 DEFINES += QT_GUI BOOST_THREAD_USE_LIB BOOST_SPIRIT_THREADSAFE
+DEFINES += USE_IPV6=1
 CONFIG += no_include_pwd
 CONFIG += thread -w
 QT += widgets

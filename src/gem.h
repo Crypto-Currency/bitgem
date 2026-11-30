@@ -8,8 +8,8 @@
 #include <map>
 
 
-static bool gemWallet = true;
-
+//static bool gemWallet = true;
+static bool gemWallet __attribute__((unused)) = true;
 
 enum GEM_TYPES {
 	DIAMOND,   // diamond : Mosh level 10
